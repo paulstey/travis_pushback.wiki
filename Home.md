@@ -1,7 +1,7 @@
 # Introduction
 This repo serves as a toy example of how to use the build process on Travis-CI to push updates back to Github. The basic idea is as follows: (1) We have some code that does some processing for us, (2) we want that processing to take place as part of the Travis build process after each Github commit, and (3) we want the result pushed back to the README on Github. 
 
-In our particular case, we have a simple Python program that generates the [hailstone sequence](https://en.wikipedia.org/wiki/Collatz_conjecture) of a given integer. Our program takes as input a plain text file (`input.txt`). That plain text file holds a single positive integer. Our program takes that integer as input and computes the hailstone sequence corresponding to that integer. The resulting hailstone sequence is then appended to the README file on our gh-pages branch of this repo.
+In our particular case, we have a simple Python program that generates the [hailstone sequence](https://en.wikipedia.org/wiki/Collatz_conjecture) of a given integer. Our program takes as input a plain text file (`input.txt`). That plain text file holds a single positive integer. Our program takes that integer and computes its hailstone sequence. The resulting hailstone sequence is then appended to the README file on our `gh-pages` branch of this repo.
 
 # Requirements
 To run this from your own machine, the following are necessary:
