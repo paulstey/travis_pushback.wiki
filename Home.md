@@ -18,7 +18,7 @@ Assuming you have the requirements listed above and you've set up the accounts, 
 
 3. Now go to your Github settings page and generate a personal access token that has repo privileges. The token is an alphanumeric string of about 40 characters. Copy this to your clipboard or a text file.
 
-4. Once you've create the `travis_test` repo and have the token, go to your Travis-CI account, and add this repo to the list of repositories that Travis tracks for you. This is done by clicking the `+` sign next to _My__Repositories_ on the landing page.
+4. Once you've create the `travis_test` repo and have the token, go to your Travis-CI account, and add this repo to the list of repositories that Travis tracks for you. This is done by clicking the `+` sign next to _My_ _Repositories_ on the landing page.
 
 5. Now you need to give add the Github token as an environment variable in Travis. This is done by selecting the repo in Travis, and then _More_ _Options_ >> _Settings_ >> _Environment_ _Variables_. Enter the name of the environment variable as `GH_TOKEN`, and then paste the alphanumeric from Step 5 in the _Value_ text entry box.
 
