@@ -34,6 +34,6 @@ Assuming you have the requirements listed above and you've set up the accounts, 
 
 11. Run  `git push origin master`. 
 
-12. Assuming everything has gone as planned, this initial commit will push the local repo to your Github, and it will trigger a build on Travis-CI. This might take a few minutes. When this build is complete, it will have created a new branch on your Github account called `gh-pages`. The README file on this new branch will have the result of the hailstone sequence for the integer you entered in Step 8.
+12. Assuming everything has gone as planned, this initial commit will push the local repo to your Github, and it will trigger a build on Travis-CI. This might take a few minutes. When this build is complete, it will have created a new branch on your Github repo called `gh-pages`. The README file on this new branch will have the result of the hailstone sequence for the integer you entered in Step 8.
 
 13. After the first commit you should edit the `.travis.yml` file so that the last line is calling the `all_other_pushes.sh` shell file. You can then generate additional hailstone sequences and have them appended to the README by repeating Steps 8 through 11.
