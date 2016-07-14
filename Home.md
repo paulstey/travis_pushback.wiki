@@ -1,7 +1,7 @@
 # Introduction
-This repo serves as a toy example of how to use the build process on Travis-CI to push updates back to Github. The basic idea is as follows: (1) We have some Python code that we want to do some processing for us, (2) we want that processing to take place as part of the Travis build process after each Github commit, and (3) we want the result pushed back to the README on Github. 
+This repo serves as a toy example of how to use the build process on Travis-CI to push updates back to Github. The basic idea is as follows: (1) We have some code that does some processing for us, (2) we want that processing to take place as part of the Travis build process after each Github commit, and (3) we want the result pushed back to the README on Github. 
 
-In our particular case, we have a Python program that takes as input the name a of plaintext file (`input.txt`). In that plain text file is a single positive integer. Our program takes that integer as input and generates the [hailstone sequence](https://en.wikipedia.org/wiki/Collatz_conjecture) corresponding to that integer. The resulting hailstone sequence is then appended to the README file on our gh-pages branch of this repo.
+In our particular case, we have a simple Python program that generates the [hailstone sequence](https://en.wikipedia.org/wiki/Collatz_conjecture) of a given integer. Our program takes as input a plain text file (`input.txt`). That plain text file holds a single positive integer. Our program takes that integer as input and computes the hailstone sequence corresponding to that integer. The resulting hailstone sequence is then appended to the README file on our gh-pages branch of this repo.
 
 # Requirements
 To run this from your own machine, the following are necessary:
@@ -22,7 +22,7 @@ Assuming you have the requirements listed above and you've set up the accounts, 
 
 5. Now you need to add the Github token as an environment variable for this repo in Travis. This is done by selecting the repo in Travis, and then _More_ _Options_ >> _Settings_ >> _Environment_ _Variables_. Enter the name of the environment variable as `GH_TOKEN`, and then paste the alphanumeric from Step 3 in the _Value_ text entry box.
 
-6. Go to the directory where you cloned the `travis_pushback` repo in Step 1. We need to change the remote repo you'll be pushing to from here. This is done by running `git remote set-url origin https://github.com/USERNAME/travis_test.git`, where `USERNAME` is your Github account's username.
+6. On your local machine, go to the directory where you cloned the `travis_pushback` repo in Step 1. We need to change the remote repo you'll be pushing to from here. This is done by running `git remote set-url origin https://github.com/USERNAME/travis_test.git`, where `USERNAME` is your Github account's username.
 
 7. Before making the first commit, make sure that the last line in `.travis.yml` calls the `initial_push.sh` shell script. For all subsequent commits, you'll want to change this to `all_other_pushes.sh`.
 
