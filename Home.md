@@ -18,9 +18,9 @@ Assuming you have the requirements listed above and you've set up the accounts, 
 
 3. Now go to your Github settings page and generate a personal access token that has repo privileges. The token is an alphanumeric string of about 40 characters. Copy this to your clipboard or a text file.
 
-4. Once you've create the `travis_test` repo and have the token, go to your Travis-CI account, and add this repo to the list of repositories that Travis tracks for you. This is done by clicking the `+` sign next to _My_ _Repositories_ on the landing page.
+4. Once you've created the `travis_test` repo and have the token, go to your Travis-CI account, and add this repo to the list of repositories that Travis tracks for you. This is done by clicking the `+` sign next to _My_ _Repositories_ on the landing page.
 
-5. Now you need to give add the Github token as an environment variable in Travis. This is done by selecting the repo in Travis, and then _More_ _Options_ >> _Settings_ >> _Environment_ _Variables_. Enter the name of the environment variable as `GH_TOKEN`, and then paste the alphanumeric from Step 5 in the _Value_ text entry box.
+5. Now you need to add the Github token as an environment variable for this repo in Travis. This is done by selecting the repo in Travis, and then _More_ _Options_ >> _Settings_ >> _Environment_ _Variables_. Enter the name of the environment variable as `GH_TOKEN`, and then paste the alphanumeric from Step 3 in the _Value_ text entry box.
 
 6. Go to the directory where you cloned the `travis_pushback` repo in Step 1. We need to change the remote repo you'll be pushing to from here. This is done by running `git remote set-url origin https://github.com/USERNAME/travis_test.git`, where `USERNAME` is your Github account's username.
 
@@ -32,8 +32,8 @@ Assuming you have the requirements listed above and you've set up the accounts, 
 
 10. Run `git commit -m "initial commit"`
 
-11. Run  `git push origin master`. 
+11. Run `git push origin master`. 
 
-12. Assuming everything has gone as planned, this initial commit will push the local repo to your Github, and it will trigger a build on Travis-CI. This might take a few minutes. When this build is complete, it will have created a new branch on your Github repo called `gh-pages`. The README file on this new branch will have the result of the hailstone sequence for the integer you entered in Step 8.
+12. Assuming everything has gone as planned, this initial commit will push the local repo to your Github, and it will trigger a build on Travis-CI. This build might take a few minutes. When it is complete, it will have created a new branch on your Github repo called `gh-pages`. The README file on this new branch will have the result of the hailstone sequence for the integer you entered in Step 8.
 
 13. After the first commit you should edit the `.travis.yml` file so that the last line is calling the `all_other_pushes.sh` shell file. You can then generate additional hailstone sequences and have them appended to the README by repeating Steps 8 through 11.
