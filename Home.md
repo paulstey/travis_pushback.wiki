@@ -26,14 +26,16 @@ Assuming you have the requirements listed above and you've set up the accounts, 
 
 7. Before making the first commit, make sure that the last line in `.travis.yml` calls the `initial_push.sh` shell script. For all subsequent commits, you'll want to change this to `all_other_pushes.sh`.
 
-8. Save the integer for which you want the hailstone sequence in the file `input.txt`.
+8. You must also edit the environment variables in `env` section of the `.travis.yml` file. They must reflect your Github username, email, and the name of your Github repo (in this example `travis_test`).
 
-9. Run `git add -A` from inside the directory you cloned in Step 1.
+9. Save the integer for which you want the hailstone sequence in the file `input.txt`.
 
-10. Run `git commit -m "initial commit"`
+10. Run `git add -A` from inside the directory you cloned in Step 1.
 
-11. Run `git push origin master`. 
+11. Run `git commit -m "initial commit"`
 
-12. Assuming everything has gone as planned, this initial commit will push the local repo to your Github, and it will trigger a build on Travis-CI. This build might take a few minutes. When it is complete, it will have created a new branch on your Github repo called `gh-pages`. The README file on this new branch will have the result of the hailstone sequence for the integer you entered in Step 8.
+12. Run `git push origin master`. 
 
-13. After the first commit you should edit the `.travis.yml` file so that the last line is calling the `all_other_pushes.sh` shell script. You can then generate additional hailstone sequences and have them appended to the README by repeating Steps 8 through 11.
+13. Assuming everything has gone as planned, this initial commit will push the local repo to your Github, and it will trigger a build on Travis-CI. This build might take a few minutes. When it is complete, it will have created a new branch on your Github repo called `gh-pages`. The README file on this new branch will have the result of the hailstone sequence for the integer you entered in Step 8.
+
+14. After the first commit you should edit the `.travis.yml` file so that the last line is calling the `all_other_pushes.sh` shell script. You can then generate additional hailstone sequences and have them appended to the README by repeating Steps 8 through 11.
